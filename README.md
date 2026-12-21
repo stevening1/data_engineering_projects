@@ -9,21 +9,18 @@ Projects span banking and anti-money laundering (AML), healthcare, retail, and r
 
 ## 🚀 Projects
 
+
 ### 🔹 SAS Viya AML Data Engineering Pipeline
 
-**Tech:** SAS Viya | SAS Studio | SAS Macro Programming | PROC SQL | SAS CAS | Python | Medallion Architecture | Dimensional Modelling | SCD Type 2 | SAS Studio Flows | GitHub Actions | CI/CD
+**Tech:** SAS Viya | SAS Studio | SAS Macro Programming | PROC SQL | SAS CAS | Python | Medallion Architecture | SCD Type 2 | SAS Studio Flows | GitHub Actions | CI/CD
 
 🔗 https://github.com/stevening1/sas-viya-aml-data-pipeline
 
-Designed and implemented an end-to-end, production-oriented data engineering pipeline supporting banking and anti-money laundering (AML) analytics using SAS Viya. Developed a Bronze, Silver, and Gold medallion architecture to ingest, validate, transform, and integrate customer, account, KYC, and transaction data.
+Designed and implemented an end-to-end, production-oriented data engineering pipeline supporting banking and anti-money laundering (AML) analytics using SAS Viya. Developed a Bronze, Silver, and Gold medallion architecture integrating customer, account, KYC, and transaction data, with an emphasis on scalability and large-volume data processing.
 
-Engineered the pipeline with large-volume data processing and scalability in mind, implementing parameterised batch ingestion, watermark-driven incremental processing, deduplication, and targeted upsert operations to minimise unnecessary historical data reprocessing. Validated the implementation using synthetic banking data containing over 50,000 initial transaction records and multiple incremental batches.
+Implemented watermark-driven incremental processing, deduplication, targeted upserts, and a dimensional model comprising fact, dimension, and bridge tables. Applied Slowly Changing Dimension Type 2 (SCD2) to preserve historical attributes and support point-in-time analysis. Incorporated automated data quality validation, rejected-record handling, batch-level audit logging, and publication to SAS Cloud Analytic Services (CAS).
 
-Developed an analytical dimensional model comprising fact, dimension, and bridge tables. Implemented incremental Gold-layer processing and Slowly Changing Dimension Type 2 (SCD2) to preserve historical customer and account attributes, maintain surrogate key relationships, and support point-in-time transaction analysis.
-
-Implemented reusable SAS macro frameworks, schema-driven ingestion, automated data quality validation, rejected-record handling, batch-level audit logging, processing controls, and reconciliation. Published analytical datasets to SAS Cloud Analytic Services (CAS) to support in-memory analytics and downstream AML use cases.
-
-Orchestrated and scheduled the end-to-end pipeline using parameterised SAS Studio Flows. Implemented environment-aware CI/CD workflows using GitHub Actions, DEV/TEST/PROD configurations, automated repository validation, runtime regression testing, TEST sign-off, versioned release packaging, and SHA-256 artifact fingerprinting.
+Orchestrated and scheduled the end-to-end pipeline using parameterised SAS Studio Flows. Implemented environment-aware CI/CD using GitHub Actions, DEV/TEST/PROD configurations, automated repository validation, runtime regression testing, TEST sign-off, and versioned release packaging.
 
 ---
 
