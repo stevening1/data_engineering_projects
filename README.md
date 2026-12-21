@@ -1,10 +1,31 @@
+
 # Data Engineering Portfolio
 
-A curated collection of end-to-end data engineering projects demonstrating practical experience designing and building data pipelines, real-time streaming solutions, cloud data platforms, analytics solutions, and CI/CD workflows using Azure, Microsoft Fabric, and Databricks.
+A curated collection of end-to-end data engineering projects demonstrating practical experience designing and implementing scalable, production-oriented data pipelines, real-time streaming solutions, cloud data platforms, analytical data models, and CI/CD workflows using SAS Viya, Azure, Microsoft Fabric, and Databricks.
+
+Projects span banking and anti-money laundering (AML), healthcare, retail, and real-time analytics, with an emphasis on incremental data processing, data quality, automation, governance, scalability, and operational reliability.
 
 ---
 
 ## 🚀 Projects
+
+### 🔹 SAS Viya AML Data Engineering Pipeline
+
+**Tech:** SAS Viya | SAS Studio | SAS Macro Programming | PROC SQL | SAS CAS | Python | Medallion Architecture | Dimensional Modelling | SCD Type 2 | SAS Studio Flows | GitHub Actions | CI/CD
+
+🔗 https://github.com/stevening1/sas-viya-aml-data-pipeline
+
+Designed and implemented an end-to-end, production-oriented data engineering pipeline supporting banking and anti-money laundering (AML) analytics using SAS Viya. Developed a Bronze, Silver, and Gold medallion architecture to ingest, validate, transform, and integrate customer, account, KYC, and transaction data.
+
+Engineered the pipeline with large-volume data processing and scalability in mind, implementing parameterised batch ingestion, watermark-driven incremental processing, deduplication, and targeted upsert operations to minimise unnecessary historical data reprocessing. Validated the implementation using synthetic banking data containing over 50,000 initial transaction records and multiple incremental batches.
+
+Developed an analytical dimensional model comprising fact, dimension, and bridge tables. Implemented incremental Gold-layer processing and Slowly Changing Dimension Type 2 (SCD2) to preserve historical customer and account attributes, maintain surrogate key relationships, and support point-in-time transaction analysis.
+
+Implemented reusable SAS macro frameworks, schema-driven ingestion, automated data quality validation, rejected-record handling, batch-level audit logging, processing controls, and reconciliation. Published analytical datasets to SAS Cloud Analytic Services (CAS) to support in-memory analytics and downstream AML use cases.
+
+Orchestrated and scheduled the end-to-end pipeline using parameterised SAS Studio Flows. Implemented environment-aware CI/CD workflows using GitHub Actions, DEV/TEST/PROD configurations, automated repository validation, runtime regression testing, TEST sign-off, versioned release packaging, and SHA-256 artifact fingerprinting.
+
+---
 
 ### 🔹 Microsoft Fabric Sales Data Engineering & Power BI Analytics
 
@@ -16,7 +37,7 @@ Built an end-to-end sales analytics solution in Microsoft Fabric using a medalli
 
 Created a Direct Lake semantic model and interactive Power BI report featuring executive sales performance, product performance, and customer insights. Developed DAX measures for revenue, year-over-year growth, year-to-date performance, customer and product contribution, and product rankings.
 
-Automated the end-to-end workflow using a Fabric pipeline with file-arrival triggers, sequential notebook execution, semantic model refresh, failure handling, and email notifications. Implemented a separate conditional Lakehouse maintenance pipeline to assess file-size and file-count thresholds and run Delta table optimization and V-Order when required.
+Automated the end-to-end workflow using a Fabric pipeline with file-arrival triggers, sequential notebook execution, semantic model refresh, failure handling, and email notifications. Implemented a separate conditional Lakehouse maintenance pipeline to assess file-size and file-count thresholds and run Delta table optimisation and V-Order when required.
 
 ---
 
@@ -72,7 +93,7 @@ Implemented parameterised KQL queries, neighbourhood filtering, and automatic da
 
 🔗 https://github.com/stevening1/covid19-azure-data-factory-databricks-project
 
-Built an end-to-end data engineering pipeline to ingest, transform, and visualize COVID-19 data across European countries, creating analysis-ready datasets to support analytics and machine learning use cases.
+Built an end-to-end data engineering pipeline to ingest, transform, and visualise COVID-19 data across European countries, creating analysis-ready datasets to support analytics and machine learning use cases.
 
 ---
 
@@ -80,16 +101,25 @@ Built an end-to-end data engineering pipeline to ingest, transform, and visualiz
 
 ### Data Engineering & Processing
 
+* SAS programming, SAS macros, and PROC SQL — reusable data processing and transformation frameworks
+* SAS Studio Flows — parameterised pipeline orchestration and scheduled execution
 * Azure Data Factory and Lakeflow Jobs — pipeline orchestration
 * Databricks and PySpark — distributed data processing
-* Python — data ingestion and application development
+* Python — data ingestion, synthetic data generation, automation, and application development
+* SQL and Spark SQL — data transformation and relational data processing
 * KQL — querying and analysing real-time data
 * Fabric Eventstream — low-code event ingestion and processing
 * Spark notebooks and Fabric Data Pipelines — data transformation and orchestration
-* Incremental data processing and Delta Lake MERGE operations
+* Medallion architecture — layered data ingestion, transformation, and analytical integration
+* Watermark-driven incremental processing, deduplication, and targeted upsert operations
+* Delta Lake MERGE operations — incremental data integration
+* Schema-driven ingestion and reusable ETL/ELT frameworks
+* Scalable batch processing and historical data management
 
-### Cloud Data Platforms
+### Cloud & Enterprise Data Platforms
 
+* SAS Viya — enterprise data engineering and analytics
+* SAS Cloud Analytic Services (CAS) — in-memory analytical data processing and publication
 * Microsoft Fabric Lakehouse — cloud-based data engineering and analytics
 * Azure Data Lake Storage Gen2 — cloud data lake architecture
 * Delta Lake — reliable analytical data storage
@@ -100,26 +130,43 @@ Built an end-to-end data engineering pipeline to ingest, transform, and visualiz
 * Azure Synapse Analytics — analytical data warehousing
 * Unity Catalog — data governance and access management
 
-### Analytics & Visualisation
+### Data Modelling, Analytics & Visualisation
 
+* Dimensional modelling — star schemas, fact tables, dimension tables, and bridge tables
+* Slowly Changing Dimensions (SCD Type 2) — historical attribute tracking and point-in-time analysis
+* Surrogate key management and historical relationship resolution
 * Power BI — interactive dashboards and reporting
 * DAX — analytical measures, time intelligence, rankings, and contribution analysis
 * Direct Lake — Power BI semantic models over OneLake data
-* Dimensional modelling — star schemas, fact tables, and dimension tables
 * Databricks AI/BI Dashboards — analytical visualisation
 * Microsoft Fabric Real-Time Dashboards — live data visualisation and monitoring
 * Fabric Activator — event-driven alerts and automation
 * Microsoft Teams integration — automated operational notifications
 
+### Data Quality & Governance
+
+* Automated source data and schema validation
+* Data cleansing, standardisation, and deduplication
+* Rejected-record handling and data quality exception management
+* Batch-level audit logging and processing metadata
+* Data reconciliation and referential integrity validation
+* Reference data and codelist management
+* Data traceability and historical data preservation
+* Batch execution controls and processing status management
+
 ### DevOps, Security & Optimisation
 
-* Git and GitHub — source control
+* Git and GitHub — source control and branch-based development workflows
 * GitHub Actions — CI/CD automation
 * Azure DevOps — development and deployment workflows
 * Databricks Asset Bundles — Databricks deployment automation
+* Environment-aware CI/CD — DEV, TEST, and PROD configuration management
+* Automated repository validation, runtime regression testing, and TEST sign-off
+* Versioned release packaging and SHA-256 artifact fingerprinting
 * Azure Key Vault — secrets and credential management
 * Managed Identities and RBAC — cloud identity and access management
-* Delta table optimization and V-Order — Lakehouse maintenance
+* Delta table optimisation and V-Order — Lakehouse maintenance
+* Incremental processing and targeted data access — reducing unnecessary data reprocessing
 * Pipeline failure handling and automated notifications
 
 ---
@@ -127,18 +174,27 @@ Built an end-to-end data engineering pipeline to ingest, transform, and visualiz
 ## 🎯 Areas of Experience
 
 * Batch and real-time data engineering
-* Cloud-based data pipeline architecture
+* Banking and anti-money laundering (AML) data engineering
+* Healthcare and retail data engineering
+* Enterprise and cloud-based data pipeline architecture
+* Scalable, production-oriented data pipeline design
 * ETL and ELT development
+* Reusable and parameterised data processing frameworks
 * Distributed data processing with Spark and PySpark
-* Medallion architecture and Delta Lake
-* Incremental data processing and upsert patterns
-* Data lake and data warehouse solutions
+* In-memory analytical data processing with SAS CAS
+* Bronze, Silver, and Gold medallion architectures
+* Watermark-driven incremental data processing and upsert patterns
+* Data lake, Lakehouse, and data warehouse solutions
 * Dimensional modelling and analytical datasets
+* SCD Type 2 and point-in-time historical data modelling
+* Data quality frameworks, auditability, and traceability
 * Semantic modelling, DAX, and business intelligence
 * Real-time streaming and event-driven architectures
 * KQL-based analytics and time-sensitive event monitoring
 * Event-driven alerting and automated notifications
 * Cloud cost analysis and optimisation
-* CI/CD and deployment automation
+* Environment-aware CI/CD and deployment automation
+* Automated validation, regression testing, and release management
 * Cloud security and least-privilege access
 * Data platform maintenance and operational reliability
+
